@@ -9,7 +9,7 @@ import sys
 import time
 import re
 
-MOD = os.path.expanduser("~/.local/libexec/speech-dispatcher-modules/sd_voicegarden-spd")
+MOD = os.environ.get("VGSPD_MODULE", os.path.expanduser("~/.local/libexec/speech-dispatcher-modules/sd_voicegarden-spd"))
 WORDS = "The quick brown fox jumps over the lazy dog".split()
 
 parts = [f"<mark name=\"w{i}\"/>{w}" for i, w in enumerate(WORDS)]
