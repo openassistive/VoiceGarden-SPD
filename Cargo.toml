@@ -12,7 +12,7 @@ rust-tts-wrapper = { git = "https://github.com/AACTools/rust-tts-wrapper", tag =
 sherpa-onnx-models = "1.5"
 
 [workspace.package]
-version = "0.5.0"
+version = "0.5.1"
 edition = "2021"
 license = "MIT"
 repository = "https://github.com/AACTools/VoiceGarden-SPD"
