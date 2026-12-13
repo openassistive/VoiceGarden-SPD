@@ -1240,8 +1240,8 @@ dependencies = [
 
 [[package]]
 name = "rust-tts-wrapper"
-version = "1.18.2"
-source = "git+https://github.com/AACTools/rust-tts-wrapper?tag=v1.18.2#6192509843d66674a3dfb9692aa46e39ca5df692"
+version = "1.20.0"
+source = "git+https://github.com/AACTools/rust-tts-wrapper?tag=v1.20.0#38865e5c8fe58ae2541da8a00e74909727921228"
 dependencies = [
  "anyhow",
  "base64 0.23.1",
