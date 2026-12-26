@@ -1240,8 +1240,8 @@ dependencies = [
 
 [[package]]
 name = "rust-tts-wrapper"
-version = "1.21.9"
-source = "git+https://github.com/AACTools/rust-tts-wrapper?tag=v1.21.9#2a4538404c742036116ab0c1ba644795ad1e62ac"
+version = "1.22.3"
+source = "git+https://github.com/AACTools/rust-tts-wrapper?tag=v1.22.3#2aa49145ca9c48d2c20d32cc615447add295ddd9"
 dependencies = [
  "anyhow",
  "base64 0.23.1",
@@ -1439,9 +1439,9 @@ dependencies = [
 
 [[package]]
 name = "sherpa-onnx-models"
-version = "1.5.6"
+version = "1.5.8"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f091735b9675e4dfb3c93e25cf8824344e71c1214f94265d3ab50f55fd65de47"
+checksum = "9585b4f42137b2a51c00f19b7db62654025c3912b3668f0dc7444d632c66ed0d"
 dependencies = [
  "serde",
  "serde_json",
